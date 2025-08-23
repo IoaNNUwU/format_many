@@ -1,0 +1,17 @@
+[package]
+name = "format_many"
+version = "1.0.0"
+edition = "2021"
+
+authors = ["ioannuwu <https://github.com/IoaNNUwU>"]
+license= "MIT"
+
+description = "Extended format_many! macro which allows formatting with variable number of argument inside one macro call"
+
+repository = "https://github.com/IoaNNUwU/format_many"
+homepage = "https://github.com/IoaNNUwU/format_many"
+
+readme = "README.md"
+
+keywords = ["macro", "format", "build"]
+categories = ["template-engine", "text-processing", "value-formatting"]

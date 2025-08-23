@@ -58,9 +58,11 @@
 #[macro_export]
 macro_rules! format_many {
     ($($($arg:tt),*);*) => {{
+        use ::std::fmt::Write as _;
+
         let mut string = ::std::string::String::new();
         $(
-            string.push_str(&::std::format!($($arg),*));
+            ::std::write!(&mut string, $($arg),*);
         )*
         string
     }};
